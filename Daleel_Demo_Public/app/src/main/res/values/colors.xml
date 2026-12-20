@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="burgundy">#655078</color>
+    <color name="burgundy_deep">#4C385F</color>
+    <color name="rose">#B39BC9</color>
+    <color name="cream">#F5EFF8</color>
+    <color name="surface">#FFFCFF</color>
+    <color name="beige">#D7C6E3</color>
+    <color name="ink">#34283F</color>
+    <color name="muted">#6C5C76</color>
+    <color name="line">#E6DAEC</color>
+    <color name="rose_wash">#EDE3F5</color>
+    <color name="on_burgundy">#FFFAFF</color>
+    <color name="found">#226744</color>
+    <color name="lost">#A23443</color>
+    <color name="received">#245B86</color>
+    <color name="neutral">#625351</color>
+</resources>

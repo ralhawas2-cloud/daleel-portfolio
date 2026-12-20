@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:layoutDirection="rtl" android:background="@color/cream">
+  <androidx.appcompat.widget.Toolbar android:id="@+id/myToolbar" android:layout_width="match_parent" android:layout_height="64dp" android:background="@color/cream" android:theme="@style/ThemeOverlay.AppCompat.Light" android:popupTheme="@style/ThemeOverlay.AppCompat.Light" app:titleTextColor="@color/burgundy" app:contentInsetStartWithNavigation="12dp" />
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:paddingTop="8dp" android:paddingBottom="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_soft_panel" android:padding="12dp">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:layout_marginEnd="10dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="حالة المفقودات" android:textSize="21sp" android:textColor="@color/burgundy" android:gravity="start" android:textStyle="bold" android:id="@+id/tvTitleFound" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="اضغط على حالة أحد عناصر حسابك لتحديثها." android:textSize="14sp" android:textColor="@color/muted" android:gravity="start" android:layout_marginTop="6dp" android:lineSpacingExtra="3dp" />
+      </LinearLayout>
+      <ImageView android:layout_width="58dp" android:layout_height="58dp" android:src="@drawable/ic_find_item" android:background="@drawable/bg_card" android:padding="14dp" android:contentDescription="@null" />
+    </LinearLayout>
+  </LinearLayout>
+  <TextView android:id="@+id/demoEmpty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="لا توجد عناصر حاليًا" android:textColor="@color/muted" android:gravity="center" android:padding="24dp" android:visibility="gone" />
+  <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvFoundList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="20dp" android:clipToPadding="false" />
+</LinearLayout>
